@@ -3,12 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Remote Expert Contract Work: Current Mercor Roles</title>
-<meta name="description" content="Remote contract roles at Mercor for experienced experts, plus one US based role, with published pay rates where Mercor posts them. Referral links, disclosed plainly.">
+<title>The Operator's Edge: Practical AI Systems for Solo Operators</title>
+<meta name="description" content="Practical AI systems for solo operators and small business owners: a free origin story framework, prompt libraries, outreach templates, automation blueprints, and a full stack bundle. Sold and delivered through Gumroad.">
+<meta property="og:title" content="The Operator's Edge: Practical AI Systems for Solo Operators">
+<meta property="og:description" content="Guides, templates, and prompt systems for people who run a business without a team. Start free, then pick the tier that fits.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ezduzit501.github.io/paid-expertise/operators-edge/">
+<meta property="og:image" content="https://public-files.gumroad.com/c99dya1whvy2pj7hypd2475ow89w">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314202e'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' fill='%23d8a441' text-anchor='middle'%3EOE%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --ink:#14202e;
-    --muted:#5a6a7a;
+    --muted:#52657a;
     --accent:#0f5fa8;
     --accent-dark:#0b4a85;
     --gold:#b98a1c;
@@ -41,15 +48,6 @@
   }
   h1{font-size:30px;line-height:1.2;font-weight:800;margin-bottom:10px}
   .sub{font-size:16px;color:var(--muted);max-width:460px;margin:0 auto}
-  .disclosure{
-    background:#fff8e6;
-    border:1px solid #e5cf8f;
-    border-radius:12px;
-    padding:14px 16px;
-    font-size:14px;
-    margin:22px 0 8px;
-  }
-  .disclosure strong{color:#7a5c00}
   h2{
     font-size:13px;
     font-weight:700;
@@ -59,7 +57,7 @@
     margin:26px 0 12px;
     text-align:center;
   }
-  .role{
+  .item{
     display:block;
     background:var(--card);
     border:1px solid var(--line);
@@ -69,19 +67,27 @@
     text-decoration:none;
     color:var(--ink);
     box-shadow:0 1px 3px rgba(20,32,46,.06);
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
   }
-  .role:active,.role:hover{border-color:var(--accent)}
-  .role .pay{
-    float:right;
+  .item:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(20,32,46,.10);transform:translateY(-1px)}
+  .item:active{border-color:var(--accent)}
+  .item:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:10px;
+    margin-bottom:6px;
+  }
+  .pay{
     font-weight:800;
     color:var(--accent-dark);
     font-size:15px;
     white-space:nowrap;
-    margin-left:10px;
   }
-  .role .title{font-size:17px;font-weight:700;line-height:1.3;margin-bottom:6px}
-  .role .fit{font-size:14px;color:var(--muted)}
-  .role .tag{
+  .title{font-size:17px;font-weight:700;line-height:1.3}
+  .fit{font-size:14px;color:var(--muted);margin-top:6px}
+  .tag{
     display:inline-block;
     font-size:11px;
     font-weight:800;
@@ -92,10 +98,9 @@
     border:1px solid #a9d8bf;
     border-radius:999px;
     padding:2px 9px;
-    margin-bottom:8px;
   }
-  .role .tag.onsite{color:#8a5a00;background:#fdf0d3;border-color:#e5cf8f}
-  .role .go{
+  .tag.flag{color:#7a5c00;background:#fdf0d3;border-color:#e5cf8f}
+  .go{
     display:inline-block;
     margin-top:12px;
     background:var(--accent);
@@ -104,8 +109,9 @@
     font-weight:700;
     padding:9px 16px;
     border-radius:8px;
+    transition:background .15s ease;
   }
-  .role:active .go,.role:hover .go{background:var(--accent-dark)}
+  .item:hover .go,.item:active .go{background:var(--accent-dark)}
   .about{
     background:var(--card);
     border:1px solid var(--line);
@@ -119,77 +125,109 @@
     text-align:center;
     font-size:13px;
     color:var(--muted);
-    margin-top:26px;
+    margin-top:28px;
   }
-  .updated{font-size:13px;color:var(--muted);text-align:center;margin-top:4px}
+  footer a{color:var(--accent)}
+  @media (prefers-reduced-motion: reduce){
+    .item,.go{transition:none}
+    .item:hover{transform:none}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header>
-    <span class="kicker">Mercor Expert Roles</span>
-    <h1>Remote expert work. Get paid for what you already know.</h1>
-    <p class="sub">Mercor hires experienced professionals on contract to train and evaluate AI systems. Most of the roles below are remote: work from home, on contract, at the pay rates Mercor publishes. Where a role sets its rate by project instead, the card says so. These are the roles open right now.</p>
+    <span class="kicker">The Operator's Edge</span>
+    <h1>Practical AI systems for solo operators</h1>
+    <p class="sub">Guides, templates, and prompt systems for people who run a business without a team. Written from real operating work, priced once, delivered instantly through Gumroad.</p>
   </header>
 
-  <div class="disclosure">
-    <strong>Disclosure, up front:</strong> the links on this page are my referral links. If you get hired through one and work, Mercor pays me a referral share. It costs you nothing and does not change your pay. James Hensley, Reclaimed Ventures LLC.
-  </div>
+  <h2>Start free</h2>
 
-  <h2>Open roles</h2>
-
-  <a class="role" href="https://work.mercor.com/jobs/list_AAABoWoZmUZ_SLUqJNtCkJsp?referralCode=5d2ca4a0-0451-4166-a6dc-22cccb893256">
-    <span class="pay">Rate set by project</span>
-    <span class="tag">Remote</span>
-    <div class="title">US Contract Attorney, Litigation</div>
-    <p class="fit">For US litigators: active bar admission, a JD from an ABA-accredited school, and 3+ years of US litigation experience. Fully remote, flexible hours, talent network.</p>
-    <span class="go">View the role</span>
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/zwzha">
+    <div class="head"><span class="tag">Free entry</span><span class="pay">Free</span></div>
+    <div class="title">The 5-Sentence Origin Story Framework</div>
+    <div class="fit">A fill in the blank system for writing your professional story in five sentences. Use it for a LinkedIn About section, a pitch, a media bio, or the first message to a stranger. Five pages, one sitting.</div>
+    <span class="go">Get it free</span>
   </a>
 
-  <a class="role" href="https://work.mercor.com/jobs/list_AAABoWUVTB6QpgVqdb5Nkon1?referralCode=5d2ca4a0-0451-4166-a6dc-22cccb893256">
-    <span class="pay">$90 to $120/hr</span>
-    <span class="tag">Remote</span>
-    <div class="title">MLOps Engineer, LLM Performance (Kernels, Profiling, Serving)</div>
-    <p class="fit">For ML systems and infrastructure engineers: 2+ years in ML systems or infrastructure, with kernels (CUDA, Triton, Pallas), profiling, or LLM serving experience, and JAX or PyTorch. Fully remote, worldwide, 40 hours a week.</p>
-    <span class="go">View the role</span>
+  <h2>Starter tier</h2>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/rhvayo">
+    <div class="head"><span></span><span class="pay">$27</span></div>
+    <div class="title">The High-Conversion AI Prompt Library for B2B Sales</div>
+    <div class="fit">150 plus prompts for prospecting, cold outreach, discovery calls, proposals, objection handling, and follow ups, organized in a searchable Notion database. Works with ChatGPT, Claude, or Grok.</div>
+    <span class="go">See the library</span>
   </a>
 
-  <a class="role" href="https://work.mercor.com/jobs/list_AAABoUYJgC6FFGQLBmRFJZvf?referralCode=5d2ca4a0-0451-4166-a6dc-22cccb893256">
-    <span class="pay">$70 to $100/hr</span>
-    <span class="tag">Remote</span>
-    <div class="title">Film &amp; Video Craft Expert (Camera, VFX, Editing &amp; Performance)</div>
-    <p class="fit">For working film and video professionals: camera, VFX, editing, color, or animation experience, trained at a respected program with 2+ years in the field, or 4+ years including theatrical-release projects. Remote, part time, 20+ hours a week.</p>
-    <span class="go">View the role</span>
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/yywslo">
+    <div class="head"><span></span><span class="pay">$27</span></div>
+    <div class="title">Founder Cold Outreach Arsenal</div>
+    <div class="fit">Thirty plus templates and scripts: LinkedIn messages, investor outreach, partnership pitches, and objection responses, plus the AI workflows that personalize each one in minutes and a thirty day cadence to follow.</div>
+    <span class="go">See the arsenal</span>
   </a>
 
-  <a class="role" href="https://work.mercor.com/jobs/list_AAABnJxZFVfIEAN0_ZNOCrGk?referralCode=5d2ca4a0-0451-4166-a6dc-22cccb893256">
-    <span class="pay">Rate set by project</span>
-    <span class="tag">Remote</span>
-    <div class="title">Software Engineer (AI-Native Platform &amp; Integrations)</div>
-    <p class="fit">For end-to-end SaaS engineers: integrations work with OAuth2, webhooks, and APIs, real fluency with AI tools, and MCP familiarity a plus. Remote, United States, talent network. Rates are set by the project.</p>
-    <span class="go">View the role</span>
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/xujqxq">
+    <div class="head"><span></span><span class="pay">$27</span></div>
+    <div class="title">AI Prompts for Local Service Businesses</div>
+    <div class="fit">42 complete fill in the blank prompts organized by trade and by job: review replies, follow up texts, estimate chases, social posts, and hiring posts for roofers, dentists, law firms, realtors, home care, salons, and spas.</div>
+    <span class="go">See the prompts</span>
   </a>
 
-  <a class="role" href="https://work.mercor.com/jobs/list_AAABohP5LZ6aNkRjkl1FMIMu?referralCode=5d2ca4a0-0451-4166-a6dc-22cccb893256">
-    <span class="pay">$80 to $110/hr</span>
-    <span class="tag onsite">United States</span>
-    <div class="title">Senior Game Designer (AI Prototyping)</div>
-    <p class="fit">For senior game designers: 7+ years in game design, shipped AAA or celebrated indie titles, Unreal or Unity prototyping, and a portfolio. Full time, 40 hours a week, United States based.</p>
-    <span class="go">View the role</span>
+  <h2>Core tier</h2>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/fwkclp">
+    <div class="head"><span></span><span class="pay">$37</span></div>
+    <div class="title">The AI Operator's Edge</div>
+    <div class="fit">Four revenue workflows with the exact prompts: a cold outreach engine, a content production system, a competitive intelligence loop, and a sales follow up machine. Includes a three layer tool stack and a thirty day activation plan.</div>
+    <span class="go">See the system</span>
   </a>
 
-  <h2>How Mercor works</h2>
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/mbxzyo">
+    <div class="head"><span></span><span class="pay">$37</span></div>
+    <div class="title">Missed-Call Text-Back Starter Kit for Local Businesses</div>
+    <div class="fit">Every missed call gets a text within a minute, automatically. The instant text back in three versions, a three touch follow up sequence, booking and reminder texts, a setup checklist for common tools, and a one page worksheet to map the flow onto your business.</div>
+    <span class="go">See the kit</span>
+  </a>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/yxbud">
+    <div class="head"><span></span><span class="pay">$47</span></div>
+    <div class="title">AI Solopreneur Automation Blueprint</div>
+    <div class="fit">A 45 plus page guide and five ready to import Make.com templates covering lead capture and nurturing, content distribution, order fulfillment and onboarding, market research, and a personal productivity command center.</div>
+    <span class="go">See the blueprint</span>
+  </a>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/pjgbw">
+    <div class="head"><span></span><span class="pay">$47</span></div>
+    <div class="title">Redemption Brand Blueprint</div>
+    <div class="fit">A step by step system for turning an unconventional background into a credible professional brand: the reframe protocol, LinkedIn structure, the first thirty days of authority content, and scripts for the hard questions.</div>
+    <span class="go">See the blueprint</span>
+  </a>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/obrglb">
+    <div class="head"><span></span><span class="pay">$47</span></div>
+    <div class="title">The 30-Day Content Engine</div>
+    <div class="fit">One idea a day becomes a social post, a short video script, and a note. A 30 day calendar template built on five content pillars, a 30 minute daily workflow, a bank of 32 opening hooks, and the five prompts that run the engine.</div>
+    <span class="go">See the engine</span>
+  </a>
+
+  <h2>The full stack</h2>
+
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/twqrx">
+    <div class="head"><span class="tag flag">Flagship bundle</span><span class="pay">$97</span></div>
+    <div class="title">AI Solopreneur Bundle</div>
+    <div class="fit">Everything in one purchase. The bundle includes the AI Solopreneur Automation Blueprint and the High-Conversion AI Prompt Library for B2B Sales, plus the AI Tech Stack Guide, which is only available inside this bundle: the tools, integrations, and setup instructions for the whole stack.</div>
+    <span class="go">Get the full stack</span>
+  </a>
 
   <div class="about">
-    <p>Mercor is a hiring platform that matches experts with companies building AI. The work is contract work: you lend your professional judgment to train and evaluate AI systems in your field.</p>
-    <p>The process is a profile built around your expertise, an AI interview that tests what you claim to know, then matching to projects that need your background. Pay rates are set by the role: most are posted up front, like the ones above, and where a rate is set by project, the card says so.</p>
-    <p>It is selective, and it should be: the rates are high because the judgment is scarce. Nobody can promise you a hire, an interview, or any earnings, and this page does not. If a role matches your record, apply once and apply well. If none of them fit today, check back: the list changes as new projects start.</p>
+    <p><strong>Who runs this store.</strong> James Hensley, CEO of Reclaimed Ventures LLC in Conway, Arkansas. These products come out of the same systems he uses to run his own companies: On Paper, SealReady, and Reclaimed Leads.</p>
+    <p>Every product is sold and delivered through Gumroad, with instant download after purchase. Questions about any product: james@onpaperapp.com</p>
   </div>
 
   <footer>
-    <p>Role list hand-picked by James Hensley and verified against Mercor's live role pages.</p>
-    <p class="updated">Last updated December 2, 2026.</p>
+    <p>The Operator's Edge is a Reclaimed Ventures LLC store. Full catalog: <a href="https://brokeistemporary.gumroad.com">brokeistemporary.gumroad.com</a></p>
   </footer>
 
 </div>
