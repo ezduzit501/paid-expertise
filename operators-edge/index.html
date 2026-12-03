@@ -5,10 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Operator's Edge: Practical AI Systems for Solo Operators</title>
 <meta name="description" content="Practical AI systems for solo operators and small business owners: a free origin story framework, prompt libraries, outreach templates, automation blueprints, and a full stack bundle. Sold and delivered through Gumroad.">
+<meta property="og:title" content="The Operator's Edge: Practical AI Systems for Solo Operators">
+<meta property="og:description" content="Guides, templates, and prompt systems for people who run a business without a team. Start free, then pick the tier that fits.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ezduzit501.github.io/paid-expertise/operators-edge/">
+<meta property="og:image" content="https://public-files.gumroad.com/c99dya1whvy2pj7hypd2475ow89w">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314202e'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' fill='%23d8a441' text-anchor='middle'%3EOE%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --ink:#14202e;
-    --muted:#5a6a7a;
+    --muted:#52657a;
     --accent:#0f5fa8;
     --accent-dark:#0b4a85;
     --gold:#b98a1c;
@@ -60,19 +67,27 @@
     text-decoration:none;
     color:var(--ink);
     box-shadow:0 1px 3px rgba(20,32,46,.06);
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
   }
-  .item:active,.item:hover{border-color:var(--accent)}
-  .item .pay{
-    float:right;
+  .item:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(20,32,46,.10);transform:translateY(-1px)}
+  .item:active{border-color:var(--accent)}
+  .item:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:10px;
+    margin-bottom:6px;
+  }
+  .pay{
     font-weight:800;
     color:var(--accent-dark);
     font-size:15px;
     white-space:nowrap;
-    margin-left:10px;
   }
-  .item .title{font-size:17px;font-weight:700;line-height:1.3;margin-bottom:6px}
-  .item .fit{font-size:14px;color:var(--muted)}
-  .item .tag{
+  .title{font-size:17px;font-weight:700;line-height:1.3}
+  .fit{font-size:14px;color:var(--muted);margin-top:6px}
+  .tag{
     display:inline-block;
     font-size:11px;
     font-weight:800;
@@ -83,10 +98,9 @@
     border:1px solid #a9d8bf;
     border-radius:999px;
     padding:2px 9px;
-    margin-bottom:8px;
   }
-  .item .tag.flag{color:#7a5c00;background:#fdf0d3;border-color:#e5cf8f}
-  .item .go{
+  .tag.flag{color:#7a5c00;background:#fdf0d3;border-color:#e5cf8f}
+  .go{
     display:inline-block;
     margin-top:12px;
     background:var(--accent);
@@ -95,8 +109,9 @@
     font-weight:700;
     padding:9px 16px;
     border-radius:8px;
+    transition:background .15s ease;
   }
-  .item:active .go,.item:hover .go{background:var(--accent-dark)}
+  .item:hover .go,.item:active .go{background:var(--accent-dark)}
   .about{
     background:var(--card);
     border:1px solid var(--line);
@@ -113,6 +128,10 @@
     margin-top:28px;
   }
   footer a{color:var(--accent)}
+  @media (prefers-reduced-motion: reduce){
+    .item,.go{transition:none}
+    .item:hover{transform:none}
+  }
 </style>
 </head>
 <body>
@@ -127,8 +146,7 @@
   <h2>Start free</h2>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/zwzha">
-    <span class="pay">Free</span>
-    <span class="tag">Free entry</span>
+    <div class="head"><span class="tag">Free entry</span><span class="pay">Free</span></div>
     <div class="title">The 5-Sentence Origin Story Framework</div>
     <div class="fit">A fill in the blank system for writing your professional story in five sentences. Use it for a LinkedIn About section, a pitch, a media bio, or the first message to a stranger. Five pages, one sitting.</div>
     <span class="go">Get it free</span>
@@ -137,47 +155,67 @@
   <h2>Starter tier</h2>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/rhvayo">
-    <span class="pay">$27</span>
+    <div class="head"><span></span><span class="pay">$27</span></div>
     <div class="title">The High-Conversion AI Prompt Library for B2B Sales</div>
     <div class="fit">150 plus prompts for prospecting, cold outreach, discovery calls, proposals, objection handling, and follow ups, organized in a searchable Notion database. Works with ChatGPT, Claude, or Grok.</div>
     <span class="go">See the library</span>
   </a>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/yywslo">
-    <span class="pay">$27</span>
+    <div class="head"><span></span><span class="pay">$27</span></div>
     <div class="title">Founder Cold Outreach Arsenal</div>
     <div class="fit">Thirty plus templates and scripts: LinkedIn messages, investor outreach, partnership pitches, and objection responses, plus the AI workflows that personalize each one in minutes and a thirty day cadence to follow.</div>
     <span class="go">See the arsenal</span>
   </a>
 
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/xujqxq">
+    <div class="head"><span></span><span class="pay">$27</span></div>
+    <div class="title">AI Prompts for Local Service Businesses</div>
+    <div class="fit">42 complete fill in the blank prompts organized by trade and by job: review replies, follow up texts, estimate chases, social posts, and hiring posts for roofers, dentists, law firms, realtors, home care, salons, and spas.</div>
+    <span class="go">See the prompts</span>
+  </a>
+
   <h2>Core tier</h2>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/fwkclp">
-    <span class="pay">$37</span>
+    <div class="head"><span></span><span class="pay">$37</span></div>
     <div class="title">The AI Operator's Edge</div>
     <div class="fit">Four revenue workflows with the exact prompts: a cold outreach engine, a content production system, a competitive intelligence loop, and a sales follow up machine. Includes a three layer tool stack and a thirty day activation plan.</div>
     <span class="go">See the system</span>
   </a>
 
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/mbxzyo">
+    <div class="head"><span></span><span class="pay">$37</span></div>
+    <div class="title">Missed-Call Text-Back Starter Kit for Local Businesses</div>
+    <div class="fit">Every missed call gets a text within a minute, automatically. The instant text back in three versions, a three touch follow up sequence, booking and reminder texts, a setup checklist for common tools, and a one page worksheet to map the flow onto your business.</div>
+    <span class="go">See the kit</span>
+  </a>
+
   <a class="item" href="https://brokeistemporary.gumroad.com/l/yxbud">
-    <span class="pay">$47</span>
+    <div class="head"><span></span><span class="pay">$47</span></div>
     <div class="title">AI Solopreneur Automation Blueprint</div>
     <div class="fit">A 45 plus page guide and five ready to import Make.com templates covering lead capture and nurturing, content distribution, order fulfillment and onboarding, market research, and a personal productivity command center.</div>
     <span class="go">See the blueprint</span>
   </a>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/pjgbw">
-    <span class="pay">$47</span>
+    <div class="head"><span></span><span class="pay">$47</span></div>
     <div class="title">Redemption Brand Blueprint</div>
     <div class="fit">A step by step system for turning an unconventional background into a credible professional brand: the reframe protocol, LinkedIn structure, the first thirty days of authority content, and scripts for the hard questions.</div>
     <span class="go">See the blueprint</span>
   </a>
 
+  <a class="item" href="https://brokeistemporary.gumroad.com/l/obrglb">
+    <div class="head"><span></span><span class="pay">$47</span></div>
+    <div class="title">The 30-Day Content Engine</div>
+    <div class="fit">One idea a day becomes a social post, a short video script, and a note. A 30 day calendar template built on five content pillars, a 30 minute daily workflow, a bank of 32 opening hooks, and the five prompts that run the engine.</div>
+    <span class="go">See the engine</span>
+  </a>
+
   <h2>The full stack</h2>
 
   <a class="item" href="https://brokeistemporary.gumroad.com/l/twqrx">
-    <span class="pay">$97</span>
-    <span class="tag flag">Flagship bundle</span>
+    <div class="head"><span class="tag flag">Flagship bundle</span><span class="pay">$97</span></div>
     <div class="title">AI Solopreneur Bundle</div>
     <div class="fit">Everything in one purchase. The bundle includes the AI Solopreneur Automation Blueprint and the High-Conversion AI Prompt Library for B2B Sales, plus the AI Tech Stack Guide, which is only available inside this bundle: the tools, integrations, and setup instructions for the whole stack.</div>
     <span class="go">Get the full stack</span>
@@ -185,7 +223,7 @@
 
   <div class="about">
     <p><strong>Who runs this store.</strong> James Hensley, CEO of Reclaimed Ventures LLC in Conway, Arkansas. These products come out of the same systems he uses to run his own companies: On Paper, SealReady, and Reclaimed Leads.</p>
-    <p>Every product is sold and delivered through Gumroad, with instant download after purchase. Questions about any product: reply to your Gumroad receipt email.</p>
+    <p>Every product is sold and delivered through Gumroad, with instant download after purchase. Questions about any product: james@onpaperapp.com</p>
   </div>
 
   <footer>
